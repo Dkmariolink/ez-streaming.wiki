@@ -268,4 +268,4 @@ For new features:
 
 ---
 
-**Ready to contribute?** Check out our [Contributing Guide](../CONTRIBUTING.md) for more details on the contribution process!
+**Ready to contribute?** Check out our [Contributing Guide](https://github.com/Dkmariolink/ez-streaming/blob/master/CONTRIBUTING.md) for more details on the contribution process!
