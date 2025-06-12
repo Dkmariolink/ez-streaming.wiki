@@ -6,7 +6,7 @@ Welcome to the EZ Streaming documentation wiki! This comprehensive guide will he
 
 New to EZ Streaming? Start here:
 
-- **[First Setup Guide](First-Setup)** - Complete walkthrough for creating your first streaming profile
+- **[First Setup Guide](First-Time-Setup)** - Complete walkthrough for creating your first streaming profile
 - **[Installation Guide](Installation-Guide)** - Download and setup instructions
 - **[Quick Start Tutorial](Quick-Start)** - Get up and running in 5 minutes
 
