@@ -10,7 +10,7 @@ EZ Streaming follows a modular, event-driven architecture built on Python and Py
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                     EZ Streaming                             │
+│                     EZ Streaming                            │
 ├─────────────────────────────────────────────────────────────┤
 │  User Interface Layer (PySide6/Qt)                          │
 │  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
@@ -21,13 +21,13 @@ EZ Streaming follows a modular, event-driven architecture built on Python and Py
 │  Business Logic Layer                                       │
 │  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
 │  │ Profile Manager │  │ Launch Sequence │  │ Process Manager │
-│  │               │  │  (State Machine) │  │                 │
+│  │                 │  │  (State Machine)│  │                 │
 │  └─────────────────┘  └─────────────────┘  └─────────────────┘
 ├─────────────────────────────────────────────────────────────┤
 │  Service Layer                                              │
 │  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
 │  │ Config Manager  │  │  App Locator    │  │Resource Monitor │
-│  │               │  │                 │  │                 │
+│  │                 │  │                 │  │                 │
 │  └─────────────────┘  └─────────────────┘  └─────────────────┘
 ├─────────────────────────────────────────────────────────────┤
 │  Infrastructure Layer                                       │
