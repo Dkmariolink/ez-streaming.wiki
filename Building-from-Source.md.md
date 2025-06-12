@@ -81,7 +81,6 @@ ez-streaming/
 ├── tests/                 # Test suite
 ├── build/                 # Build artifacts
 ├── dist/                  # Distribution files
-├── memory-bank/           # AI assistant memory
 ├── EZStreaming.spec       # PyInstaller spec file
 ├── fresh_env.txt          # Python dependencies
 ├── requirements.txt       # Alternative dependencies file
